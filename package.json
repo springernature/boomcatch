@@ -36,7 +36,7 @@
     "qs": "~6.4.0",
     "request": "~2.88.2",
     "toobusy-js": "~0.5.1",
-    "ua-parser-js": "0.7.40",
+    "ua-parser-js": "0.7.42",
     "useragent": "~2.3.0",
     "uuid": "~3.0.1",
     "yamlparser": "~0.0.2"
